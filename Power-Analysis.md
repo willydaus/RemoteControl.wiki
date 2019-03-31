@@ -1,1 +1,5 @@
-xc
+To breakdown the power usage of one battery set on a TV remote, I used my own home as a reference point. The math is slightly skewed since I do not have have button clicks monitored over the battery life, but would seems to fit an appropriate average.
+
+In a four person household where everyone uses the television, on average there would be roughly 100-150 button presses a day. This factors in turning on the TV, turning off the TV, changing volume, changing channels, searching recordings, fast forwarding, pausing, and exiting the home DVR. That being said, the two AA batteries last about 6 months in the remote before needing to be changed. Calling it 125 button presses a day, times 6 months of about 30 days each... that runs an average button clicking at a total of 22,500 button presses for the batter set life time. 
+
+Therefore, with the Duracell AA battery running at 50 cents a piece, and two AAs for one remote, that means each button press equates to four hundred-thousandths of a cent per press.
