@@ -1,0 +1,5 @@
+One of the most common protocols for remote controllers is the RC-5 format. To create logical 0s and 1s through the led transmitted frequency, a pulse/pause ratio is implemented. A logical 0 is built with a high pulse burst followed by a pause, and a logical 1 is built with a pause followed by a high pulse burst. Both of these total transmit times clock in at 1.778ms.
+
+Now, according to SB-Projects.net, RC-5 has pre-defined commands that help operate the TV shortcuts. To find the full list, click the link here: https://www.sbprojects.net/knowledge/ir/rc5.php
+
+The main address would be $00, which controls the TV. Then, the commands $00 - $09 hold the digits 0-9 respectively, and other featured ones include $0C (mute), $0D (Volume Up), $0E (Volume Down), $11 (Channel Up), and $12 (Channel Down).
